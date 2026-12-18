@@ -17,16 +17,28 @@ pedidos de clientes por campaña e informes de producción.
 
 ## ⬇️ Descargar
 
-Los instaladores están en **[Releases](../../releases)** — descarga el `FacturaWill.exe`
-de la última versión.
+Los instaladores están en **[Releases](../../releases)** — descarga el archivo de la última versión.
 
-> No necesitas instalar .NET: el ejecutable es **autocontenido** (~155 MB).
+| Archivo | Tamaño | Para quién |
+|---------|--------|------------|
+| **`FactuWill-Setup-X.Y.Z.exe`** | ~60 MB | ⭐ **Recomendado** — instalador completo |
+| `FactuWill-X.Y.Z-publish.zip` | ~104 MB | Alternativa sin instalador |
+| `FacturaWill.exe` | ~155 MB | Solo si ya tienes las DLLs junto al exe |
 
-### 🚀 Instalación
+> No necesitas instalar .NET: todo va incluido (**autocontenido**).
 
-1. Copia la carpeta `publish\` completa al PC.
-2. Ejecuta `FacturaWill.exe`.
-3. Crea un acceso directo si quieres — listo.
+### 🚀 Instalación con el instalador (recomendado)
+
+1. Ejecuta `FactuWill-Setup-X.Y.Z.exe`
+2. Siguiente → Instalar *(se instala en tu usuario, no pide administrador)*
+3. Listo — acceso directo en el escritorio y menú inicio
+
+Incluye desinstalador en *Configuración → Aplicaciones* de Windows.
+
+### 📦 Instalación manual (ZIP)
+
+1. Descomprime `FactuWill-X.Y.Z-publish.zip` en la carpeta que quieras
+2. Ejecuta `FacturaWill.exe`
 
 **Actualizaciones automáticas**: la app comprueba sola si hay versión nueva al arrancar
 y te ofrece actualizar con un clic. No hay que hacer nada más.
@@ -55,8 +67,8 @@ y te ofrece actualizar con un clic. No hay que hacer nada más.
 
 ```
 tpv-facturacion-verifactu-releases/
-└── README.md          ← este archivo
-└── Releases/          ← ejecutables por versión (assets)
+├── README.md          ← este archivo
+└── Releases/          ← instaladores y ejecutables por versión (assets)
 ```
 
 > 💡 El **código fuente** es privado y vive en
